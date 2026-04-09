@@ -1,0 +1,15 @@
+C:\Users\Administrateur\source\repos\PerfectBat\PerfectBat\bin\Debug\PerfectBat.exe.config
+C:\Users\Administrateur\source\repos\PerfectBat\PerfectBat\bin\Debug\PerfectBat.exe
+C:\Users\Administrateur\source\repos\PerfectBat\PerfectBat\bin\Debug\PerfectBat.pdb
+C:\Users\Administrateur\source\repos\PerfectBat\PerfectBat\bin\Debug\PerfectBat.xml
+C:\Users\Administrateur\source\repos\PerfectBat\PerfectBat\bin\Debug\Bunifu_UI_v1.5.3.dll
+C:\Users\Administrateur\source\repos\PerfectBat\PerfectBat\bin\Debug\MaterialSkin.dll
+C:\Users\Administrateur\source\repos\PerfectBat\PerfectBat\obj\Debug\PerfectBat.vbprojAssemblyReference.cache
+C:\Users\Administrateur\source\repos\PerfectBat\PerfectBat\obj\Debug\PerfectBat.Form1.resources
+C:\Users\Administrateur\source\repos\PerfectBat\PerfectBat\obj\Debug\PerfectBat.Resources.resources
+C:\Users\Administrateur\source\repos\PerfectBat\PerfectBat\obj\Debug\PerfectBat.vbproj.GenerateResource.cache
+C:\Users\Administrateur\source\repos\PerfectBat\PerfectBat\obj\Debug\PerfectBat.vbproj.CoreCompileInputs.cache
+C:\Users\Administrateur\source\repos\PerfectBat\PerfectBat\obj\Debug\PerfectBat.vbproj.CopyComplete
+C:\Users\Administrateur\source\repos\PerfectBat\PerfectBat\obj\Debug\PerfectBat.exe
+C:\Users\Administrateur\source\repos\PerfectBat\PerfectBat\obj\Debug\PerfectBat.xml
+C:\Users\Administrateur\source\repos\PerfectBat\PerfectBat\obj\Debug\PerfectBat.pdb
